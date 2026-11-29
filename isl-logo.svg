@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0c18"/>
+      <stop offset="1" stop-color="#141428"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00ffc8"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4dffd8"/>
+      <stop offset=".55" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <!-- tile -->
+  <rect x="18" y="18" width="476" height="476" rx="118" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="118" fill="none" stroke="url(#ring)" stroke-width="7" opacity=".95"/>
+  <!-- glass top sheen -->
+  <path d="M18 136 Q18 18 136 18 L376 18 Q494 18 494 136 L494 200 Q256 150 18 200 Z" fill="#ffffff" opacity=".05"/>
+
+  <!-- aura behind monogram -->
+  <circle cx="256" cy="268" r="150" fill="#00ffc8" opacity=".10" filter="url(#soft)"/>
+  <circle cx="256" cy="268" r="120" fill="#7c3aed" opacity=".14" filter="url(#soft)"/>
+
+  <!-- ISL monogram -->
+  <g filter="url(#glow)">
+    <text x="256" y="316" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="172" letter-spacing="14" fill="url(#letters)">ISL</text>
+  </g>
+
+  <!-- neon underline spark -->
+  <rect x="146" y="356" width="220" height="10" rx="5" fill="url(#ring)" filter="url(#glow)"/>
+
+  <!-- corner accents, gamer style -->
+  <path d="M92 92 h44 M92 92 v44" stroke="#00ffc8" stroke-width="8" stroke-linecap="round" fill="none" opacity=".85"/>
+  <path d="M420 420 h-44 M420 420 v-44" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" fill="none" opacity=".85"/>
+</svg>
