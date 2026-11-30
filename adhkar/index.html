@@ -266,6 +266,7 @@ header.app h1{font-size:1.05rem;font-weight:700;color:var(--ink)}
   <button class="ic-btn hidden" id="backBtn" onclick="goBack()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
   <h1 id="hdrTitle">أذكاري وآيات</h1>
   <div class="spacer"></div>
+  <button class="ic-btn" onclick="go('#/support')" title="ادعم المطور"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 000-7.8z"/></svg></button>
   <button class="ic-btn" onclick="go('#/settings')" title="الإعدادات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.24.6.87 1 1.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></button>
 </header>
 <main id="root" class="view"></main>
@@ -1196,7 +1197,7 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http') && !loca
   navigator.serviceWorker.addEventListener('controllerchange', ()=>{ if(!reloaded){ reloaded = true; location.reload(); } });
 }
 // ---------- in-app update checker (standalone APK only) ----------
-const APP_VERSION_CODE = 12; // يتزامن مع versionCode في build.gradle — ضمان لو الجسر رجّع قيمة غلط
+const APP_VERSION_CODE = 15; // يتزامن مع versionCode في build.gradle — ضمان لو الجسر رجّع قيمة غلط
 async function checkUpdate(){
   if(!(window.AndroidNotif && AndroidNotif.available())) return;
   let cur = 0;
