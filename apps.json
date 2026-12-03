@@ -1,58 +1,84 @@
 {
- "owner": "إسلام عوض الله | Islam Awadallah",
- "apps": [
-  {
-   "id": "adhkar",
-   "name": "أذكاري وآيات",
-   "tagline": "المصحف بالتفسير الميسر والأذكار اليومية، بدون إنترنت",
-   "icon": "shots/adhkar-icon.png",
-   "web": "https://isl-apps.github.io/adhkar/",
-   "apk": "adhkar/adhkari.apk",
-   "version": "2.9.0",
-   "size": "٤٫٥ ميجا",
-   "tags": [
-    "قرآن كريم",
-    "تفسير",
-    "أذكار",
-    "أوفلاين"
-   ],
-   "features": [
-    "المصحف كاملًا مع التفسير",
-    "أذكار الصباح والمساء وأذان بمواقيتك",
-    "مسبحة وبحث في القرآن"
-   ],
-   "shots": [
-    "shots/adhkar-home.jpg",
-    "shots/adhkar-quran.jpg",
-    "shots/adhkar-tafsir.jpg",
-    "shots/adhkar-settings.jpg"
-   ]
-  },
-  {
-   "id": "rakkaz",
-   "name": "ركّز",
-   "tagline": "بومودورو ومذاكرة وخطة يومك، بدون إنترنت",
-   "icon": "shots/rakkaz-icon.png",
-   "apk": "rakkaz/rakkaz.apk",
-   "version": "1.1",
-   "size": "٠٫٤ ميجا",
-   "tags": [
-    "تركيز",
-    "مذاكرة",
-    "بومودورو",
-    "أوفلاين"
-   ],
-   "features": [
-    "جلسات تركيز بتثبيت الشاشة",
-    "وقتك على كل مادة وخطة اليوم",
-    "إحصائيات وهدف يومي"
-   ],
-   "shots": [
-    "shots/rakkaz-home.jpg",
-    "shots/rakkaz-lock.jpg",
-    "shots/rakkaz-plan.jpg",
-    "shots/rakkaz-stats.jpg"
-   ]
-  }
- ]
+  "owner": "إسلام عوض الله | Islam Awadallah",
+  "apps": [
+    {
+      "id": "adhkar",
+      "name": "أذكاري وآيات",
+      "tagline": "المصحف بالتفسير الميسر والأذكار اليومية، بدون إنترنت",
+      "icon": "shots/adhkar-icon.png",
+      "web": "https://isl-apps.github.io/adhkar/",
+      "apk": "adhkar/adhkari.apk",
+      "version": "2.9.0",
+      "size": "٤٫٥ ميجا",
+      "tags": [
+        "قرآن كريم",
+        "تفسير",
+        "أذكار",
+        "أوفلاين"
+      ],
+      "features": [
+        "المصحف كاملًا مع التفسير",
+        "أذكار الصباح والمساء وأذان بمواقيتك",
+        "مسبحة وبحث في القرآن"
+      ],
+      "shots": [
+        "shots/adhkar-home.jpg",
+        "shots/adhkar-quran.jpg",
+        "shots/adhkar-tafsir.jpg",
+        "shots/adhkar-settings.jpg"
+      ]
+    },
+    {
+      "id": "rakkaz",
+      "name": "ركّز",
+      "tagline": "بومودورو ومذاكرة وخطة يومك، بدون إنترنت",
+      "icon": "shots/rakkaz-icon.png",
+      "apk": "rakkaz/rakkaz.apk",
+      "version": "1.1",
+      "size": "٠٫٤ ميجا",
+      "tags": [
+        "تركيز",
+        "مذاكرة",
+        "بومودورو",
+        "أوفلاين"
+      ],
+      "features": [
+        "جلسات تركيز بتثبيت الشاشة",
+        "وقتك على كل مادة وخطة اليوم",
+        "إحصائيات وهدف يومي"
+      ],
+      "shots": [
+        "shots/rakkaz-home.jpg",
+        "shots/rakkaz-lock.jpg",
+        "shots/rakkaz-plan.jpg",
+        "shots/rakkaz-stats.jpg"
+      ]
+    },
+    {
+      "id": "khatma",
+      "name": "رفيق الختمة",
+      "tagline": "ختمتك مع صحابك: وِرد يومي، متابعة حفظ ومراجعة",
+      "icon": "shots/khatma-icon.png",
+      "apk": "khatma/2-khatma.apk",
+      "version": "1.8.0",
+      "size": "١٩ ميجا",
+      "tags": [
+        "ختمة",
+        "حفظ",
+        "مراجعة",
+        "شلة"
+      ],
+      "features": [
+        "خطة ختمة ووِرد يومي مع شلّة صحاب",
+        "مصحف كامل، والتسميع الحر بدفعة واحدة",
+        "متابعة حفظ ومراجعة بفترات متباعدة"
+      ],
+      "shots": [
+        "shots/khatma-home.jpg",
+        "shots/khatma-more.jpg",
+        "shots/khatma-hifz.jpg",
+        "shots/khatma-tasbih.jpg"
+      ]
+    }
+  ]
 }
